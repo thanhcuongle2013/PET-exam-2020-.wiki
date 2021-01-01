@@ -25,7 +25,7 @@ Now it's the time to browse the books and resources for the 1st categories: <str
 <h3>Complete Preliminary (PET) (2020 Exam)</h3>
 <div class="first-sentence-half">
 
-[caption id="attachment_203" align="alignleft" width="600"]<img class="size-full wp-image-203" src="https://writingaddict.xyz/wp-content/uploads/2020/12/image_195509_1_30243.jpg" alt="book cover - Complete PET 2020" width="600" height="600" /> book cover - Complete PET 2020[/caption]
+![Complete PET 2020](https://writingaddict.xyz/wp-content/uploads/2020/12/image_195509_1_30243.jpg)
 
 <strong>Complete Preliminary 2nd edition</strong> is the most thorough preparation for the revised B1 Preliminary.
 
@@ -38,7 +38,7 @@ Moreover, students are able to create confidence through our unique understandin
 
 We can refer to some pages extracted from this book. <a href="https://writingaddict.xyz/function-banks-for-writing-and-speaking-pet-2020/"><strong>Function banks for Writing and Speaking - extracted from Complete PET 2020</strong></a>
 <h3>Total B1 Preliminary Now (PET &amp; PET4S) Student's Book with Vocabulary Maximiser</h3>
-[caption id="attachment_208" align="alignleft" width="149"]<img class=" wp-image-208" src="https://writingaddict.xyz/wp-content/uploads/2020/12/Total-B1-Preliminary-Now-Cover.jpg" alt="Total B1 Preliminary Now - Cover" width="149" height="211" /> Total B1 Preliminary Now - Cover[/caption]
+![Total B1 Preliminary Now - Cover](https://writingaddict.xyz/wp-content/uploads/2020/12/Total-B1-Preliminary-Now-Cover.jpg)
 
 A comprehensive preparation for the new B1 Preliminary exam 2020 from Publisher<b>:</b> <strong>Black Cat Publishing</strong>.
 
