@@ -3,6 +3,9 @@ TOTAL B1 Preliminary NOW! PDF
 ![](https://writingaddict.xyz/wp-content/uploads/2020/12/Total-B1-Preliminary-Now-Cover.jpg)
 
 Revised for 2020
+
+CHECK FOR THE OTHER BOOKS AND RESOURCES AT [https://writingaddict.xyz/updated-books-for-b1-pet-exam-2020/](https://writingaddict.xyz/updated-books-for-b1-pet-exam-2020/)
+
 For a complete preparation for the new B1 Preliminary exam
 
 Total B1 Preliminary Now! Prepares the student for both the Cambridge English B1 Preliminary standard certification and the for Schools version, with a view to the new exam which will come into effect in 2020.
