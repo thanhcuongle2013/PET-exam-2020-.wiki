@@ -38,7 +38,6 @@ Moreover, students are able to create confidence through our unique understandin
 
 We can refer to some pages extracted from this book. <a href="https://writingaddict.xyz/function-banks-for-writing-and-speaking-pet-2020/"><strong>Function banks for Writing and Speaking - extracted from Complete PET 2020</strong></a>
 <h3>Total B1 Preliminary Now (PET &amp; PET4S) Student's Book with Vocabulary Maximiser</h3>
-![Total B1 Preliminary Now - Cover](https://writingaddict.xyz/wp-content/uploads/2020/12/Total-B1-Preliminary-Now-Cover.jpg)
 
 A comprehensive preparation for the new B1 Preliminary exam 2020 from Publisher<b>:</b> <strong>Black Cat Publishing</strong>.
 
@@ -48,18 +47,18 @@ Furthermore, it can also serve as intensive preparation for the B1 Preliminary q
 <h3 class="hubh1">Compact Preliminary for Schools Second Edition</h3>
 As its name, it is short, fast, focused exam preparation - a 50 to 60 hour course for the B1 Preliminary for Schools exam from 2020. It would be useful for a short test before going to Practice the tests.
 
-[caption id="attachment_210" align="alignleft" width="180"]<img class="size-full wp-image-210" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Compact-Preliminary-for-Schools-2nd.jpg" alt="Compact Preliminary for Schools 2nd" width="180" height="227" /> Compact Preliminary for Schools 2nd[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Compact-Preliminary-for-Schools-2nd.jpg)
 
 Least but not least, Compact offers intensive revision and practice to quickly maximize student performance. With this course you will consolidate language and skills for exam success through clear, concise training. Compact help you build confidence with its unique step-by-step approach and teaches essential exam strategies through user-friendly Exam tips. The exam-specific Grammar sections and Grammar reference deepen understanding of language structures, while the Speaking bank and Writing bank extend proficiency in productive skills. Additional projects in the second edition extend the learning potential for classes with more teaching hours.
 <h2><strong>Test preparation and practice </strong>for PET 2020</h2>
 <h3>B1 Preliminary 1 for the Revised 2020 Exam</h3>
-[caption id="attachment_212" align="alignleft" width="180"]<img class="size-full wp-image-212" src="https://writingaddict.xyz/wp-content/uploads/2021/01/B1-Preliminary-1-for-the-Revised-2020-Exam.jpg" alt="B1 Preliminary 1 for the Revised 2020 Exam" width="180" height="234" /> B1 Preliminary 1 for the Revised 2020 Exam[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/B1-Preliminary-1-for-the-Revised-2020-Exam.jpg)
 
 Authentic, original examination papers from Cambridge Assessment English provide perfect practice because they are EXACTLY like the real exam.
 
 Inside B1 Preliminary for the revised 2020 exam you'll find four complete examination papers from Cambridge Assessment English. Be confident on exam day by working through each part of the exam and scoring system so you can familiarize yourself with the format and practice your exam technique. The book contains transcripts, sample Writing answers, scripts for the Speaking test, and sample answer sheets. Moreover, you can download the audio for the Listening tests, example Speaking test video and answer keys with extra explanations (instructions on inner front cover), or access your audio and video directly via QR codes in the book.
 <h3><strong>Succeed in Cambridge English B1 Preliminary - 8 Practice Tests for the Revised Exam from 2020</strong></h3>
-<img class="size-full wp-image-213 alignleft" src="https://writingaddict.xyz/wp-content/uploads/2021/01/succeed_in_cambridge_english_b1_preliminary_students_book.jpg" alt="&quot;&lt;yoastmark" />
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/succeed_in_cambridge_english_b1_preliminary_students_book.jpg)
 
 <b>Succeed in …</b> has been quite well-known as the good books series of 8 practice tests for many Cambridge Exams, especially B1 Preliminary 2020. Let's have a look on their key features below:
 <ul>
@@ -76,7 +75,7 @@ Inside B1 Preliminary for the revised 2020 exam you'll find four complete examin
  	<li>Audio scripts, Answer Key, MP3 Audio CD</li>
 </ol>
 <h3>PET Practice Tests Plus: B1 Preliminary for Schools Practice Tests Plus - from Pearson</h3>
-[caption id="attachment_214" align="alignleft" width="250"]<img class="size-full wp-image-214" src="https://writingaddict.xyz/wp-content/uploads/2021/01/B1-Preliminary-PET-2020-Exam-Practice-Tests-Plus.jpg" alt="B1 Preliminary for Schools Practice Tests Plus" width="250" height="315" /> B1 Preliminary for Schools Practice Tests Plus[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/B1-Preliminary-PET-2020-Exam-Practice-Tests-Plus.jpg)
 
 <b><i>The Practice Tests Plus</i></b> series provides authentic practice for the <b>Cambridge English Preliminary exam</b>,  including complete tests with guidance and useful tips which maximize learners’ chances of excelling.
 
@@ -95,7 +94,7 @@ Key features are:
 </ul>
 <h2>PET Trainer and Practice Test</h2>
 <h3 class="hide-mob">Oxford Preparation &amp; Practice for Cambridge English B1 Preliminary (PET) (2020 Exam) Exam Trainer</h3>
-[caption id="attachment_215" align="alignleft" width="250"]<img class="size-full wp-image-215" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Oxford-Preparation-Practice-for-Cambridge-English-B1-Preliminary-PET-2020-Exam-Exam-Trainer.jpg" alt="Oxford Preparation &amp; Practice for Cambridge English B1 Preliminary (PET) (2020 Exam) Exam Trainer" width="250" height="351" /> Oxford Preparation &amp; Practice for Cambridge English B1 Preliminary (PET) (2020 Exam) Exam Trainer[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Oxford-Preparation-Practice-for-Cambridge-English-B1-Preliminary-PET-2020-Exam-Exam-Trainer.jpg)
 
 Preparing students for the Cambridge English B1 Preliminary exam.
 
@@ -105,26 +104,26 @@ Moreover, this Student's Book Pack contains the resources your students need to 
 
 Through its combination of systematic training activities and practice tests, students will be well prepared and can sit the exam with confidence.
 <h3 class="hubh1">B1 Preliminary for Schools Trainer 1 for the Revised 2020 Exam</h3>
-[caption id="attachment_171" align="alignleft" width="180"]<img class="size-full wp-image-171" src="https://writingaddict.xyz/wp-content/uploads/2020/12/9781108528870.jpg" alt="B1 Preliminary for Schools Trainer 1 for the Revised 2020 Exam" width="180" height="227" /> B1 Preliminary for Schools Trainer 1 for the Revised 2020 Exam[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2020/12/9781108528870.jpg)
 
 Six full practice tests plus easy-to-follow expert guidance and exam tips designed to guarantee exam success.
 
 Furthermore, B1 Preliminary for Schools Trainer includes six full practice tests, the first two with easy-to-follow, expert guidance. The two guided tests include: 42 Tips, 24 Advice boxes, 12 Remember boxes, Training activities, Exam practice, Exam orientation and frequently asked questions. Build confidence in each exam paper by following the step-by-step guidance, tips and strategies in the Training and Exam Practice exercises in the first two tests. Develop exam technique with the final four tests, applying the lessons, techniques and hints acquired in Tests 1 and 2.
 <h3 class="hide-mob">Exam Booster for Preliminary (PET) &amp; Preliminary for Schools (PET4S) (2020 Exams)</h3>
-[caption id="attachment_216" align="alignleft" width="179"]<img class=" wp-image-216" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Exam-Booster-for-Preliminary-PET-2020.jpg" alt="Exam Booster for Preliminary (PET) 2020" width="179" height="253" /> Exam Booster for Preliminary (PET) 2020[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Exam-Booster-for-Preliminary-PET-2020.jpg)
 
 Essential exam task practice for class or home study for use alongside a course book or intensively before the exam.
 
 Focus on essential exam practice for the revised 2020 exams with the Exam Booster for B1 Preliminary and B1 Preliminary for Schools. Maximize learners' potential with dedicated exam task practice for class or home study. 48 exam tasks practice each part of the exam three times while exam facts provide practical information. Moreover, exam tips provide useful advice on how to approac<span class="more-content">h the exercises and 'Get it right' boxes highlight typical candidate errors in the exam. This student edition Exam Booster is suitable for both B1 Preliminary and B1 Preliminary for Schools. </span>
 <h2>L<strong>anguage development books for PET 2020</strong></h2>
 <h3 class="hubh1">Cambridge Vocabulary for PET</h3>
-[caption id="attachment_219" align="alignleft" width="180"]<img class="wp-image-219 size-full" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Cambridge-Vocabulary-for-PET.jpg" alt="Cambridge Vocabulary for PET" width="180" height="234" /> Cambridge Vocabulary for PET[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Cambridge-Vocabulary-for-PET.jpg)
 
 This book covers the vocabulary needed for the PET Exam and provides students with practice of exam tasks from each paper. It includes common learner error warnings and exam tips to help students improve their exam performance.
 
 Moreover, this book covers the vocabulary needed for the PET exam. It provides students with practice of exam tasks from the Reading, Writing and Listening papers. The book includes useful tips on how to approach exams tasks and learn vocabulary. Moreover, It is informed by the Cambridge International Corpus and the Cambridge Learner Corpus to ensure that the vocabulary is presented in genuine contexts and covers real learner errors.
 <h3 class="hubh1">Cambridge Grammar for PET</h3>
-<img class="alignleft wp-image-220 size-full" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Cambridge-Grammar-for-PET.jpg" alt="&quot;&lt;yoastmark" width="180" height="235" />
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Cambridge-Grammar-for-PET.jpg)
 
 Cambridge Grammar for PET provides complete coverage of the grammar needed for the Cambridge PET exam, and develops listening skills at the same time. Furthermore, it includes the full range of PET exam tasks from the Reading, Writing and Listening papers, and contains helpful grammar explanations and a grammar glossary.
 <p class="brown"><strong>Key features</strong></p>
@@ -137,7 +136,7 @@ Cambridge Grammar for PET provides complete coverage of the grammar needed for t
  	<li>Includes a helpful grammar glossary where difficult grammatical language is explained simply.</li>
 </ul>
 <h3>Common Mistakes at PET...and How to Avoid Them</h3>
-[caption id="attachment_221" align="alignleft" width="180"]<img class="wp-image-221 size-full" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Common-Mistakes-at-PET...and-How-to-Avoid-Them.jpg" alt="Common Mistakes at PET" width="180" height="256" /> Common Mistakes at PET...and How to Avoid Them[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Common-Mistakes-at-PET...and-How-to-Avoid-Them.jpg)
 
 This invaluable little book highlights the real mistakes that students make in the exam - and shows how to avoid them. Based on analysis of thousands of exam scripts, each unit targets a key problem area. Moreover, clear explanations and exercises help students to use the language accurately. Regular tests offer students a further opportunity to check and consolidate what they have learnt.
 <ul>
@@ -151,7 +150,7 @@ This invaluable little book highlights the real mistakes that students make in t
 <div class="ce-text" data-v-26b0fb56="">
 <div class="rte">
 
-[caption id="attachment_223" align="alignleft" width="211"]<img class="wp-image-223 size-medium" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Check-Your-Vocabulary-for-PET-211x300.jpg" alt="Check Your Vocabulary for PET" width="211" height="300" /> Check Your Vocabulary for PET[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Check-Your-Vocabulary-for-PET.jpg)
 <p class="text-center">A range of workbooks for students preparing for English exams</p>
 
 </div>
@@ -177,8 +176,7 @@ This invaluable little book highlights the real mistakes that students make in t
 <div class="rte">Covers general and topic-specific vocabulary, as well as grammar, use of English, comprehension, pronunciation and spelling</div></li>
 </ul>
 <h3 class="text-center">Destination Grammar and Vocabulary B1</h3>
-<img class="wp-image-225 alignleft" src="https://writingaddict.xyz/wp-content/uploads/2021/01/DESTINATION-B1-215x300.jpg" alt="&quot;&lt;yoastmark" />
-
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/DESTINATION-B1.jpg)
 The "Destination Grammar" is the ideal grammar and vocabulary practice book for all students preparing to take any B1 level exam. The book contains 28 grammar units and 14 vocabulary units covering a wide range of exercise types, including those found in PET. This is the With Key edition containing an answer key and seven extra photocopiable tests.
 <p class="text-center"><strong>Key features</strong></p>
 
@@ -195,7 +193,7 @@ The "Destination Grammar" is the ideal grammar and vocabulary practice book for 
 <div class="rte">The series includes fourteen 2-page reviews and two 4-page progress tests, providing extensive opportunities for consolidation of grammar and vocabulary skills.</div></li>
 </ul>
 <h3><strong>Collins Work On Your Vocabulary - Intermediate B1</strong></h3>
-[caption id="attachment_227" align="alignleft" width="205"]<img class="wp-image-227 size-medium" src="https://writingaddict.xyz/wp-content/uploads/2021/01/Collins-Work-on-Your…-Vocabulary-B1-205x300.jpg" alt="Collins Work on Your… - Vocabulary - B1" width="205" height="300" /> Collins Work on Your… - Vocabulary - B1[/caption]
+![](https://writingaddict.xyz/wp-content/uploads/2021/01/Collins-Work-on-Your…-Vocabulary-B1.jpg)
 
 Hundreds of words to learn and remember.
 
