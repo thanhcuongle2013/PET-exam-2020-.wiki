@@ -36,7 +36,7 @@ Now it's the time to browse the books and resources for the 1st categories: <str
 
 Moreover, students are able to create confidence through our unique understanding of the exam and insights from the success of previous candidates. Via examination guidance and integrated examination procedure, a specific examination trip using the <strong>Complete</strong> formula offers effective and stress-free results.
 
-We can refer to some pages extracted from this book. <a href="https://writingaddict.xyz/function-banks-for-writing-and-speaking-pet-2020/"><strong>Function banks for Writing and Speaking - extracted from Complete PET 2020</strong></a>
+We can refer to some pages extracted from this book. <a href="https://writingaddict.xyz/writing/function-banks-for-writing-and-speaking-pet-2020/"><strong>Function banks for Writing and Speaking - extracted from Complete PET 2020</strong></a>
 <h3>Total B1 Preliminary Now (PET &amp; PET4S) Student's Book with Vocabulary Maximiser</h3>
 
 A comprehensive preparation for the new B1 Preliminary exam 2020 from Publisher<b>:</b> <strong>Black Cat Publishing</strong>.
