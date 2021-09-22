@@ -4,7 +4,7 @@ TOTAL B1 Preliminary NOW! PDF
 
 Revised for 2020
 
-CHECK FOR THE OTHER BOOKS AND RESOURCES AT [https://writingaddict.xyz/updated-books-for-b1-pet-exam-2020/](https://writingaddict.xyz/updated-books-for-b1-pet-exam-2020/)
+CHECK FOR THE OTHER BOOKS AND RESOURCES AT [https://writingaddict.xyz/review/updated-books-for-b1-pet-exam-2020//](https://writingaddict.xyz/review/updated-books-for-b1-pet-exam-2020//)
 
 For a complete preparation for the new B1 Preliminary exam
 
